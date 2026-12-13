@@ -30,8 +30,11 @@
   Due to the rampant AI scrapers and the growing wave of low-effort generated code on GitHub, most of my repositories are now private.<br>
   I’m considering migrating to alternatives like Exa's Forgejo.<br>
 <div align="center">
+<!--
 <div style="padding-left: 40px; padding-right: 40px;">
   <img src="handmade-network-logo.svg" alt="handmade"">
 </div>
+-->
+
 
 
